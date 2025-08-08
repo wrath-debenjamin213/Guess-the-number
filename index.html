@@ -1,0 +1,57 @@
+<!--Guessing the game name-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>🤔Guess the number:😵</title>
+        <meta name = "author" description = "Ishaan Punetha">
+        <meta name = "content" description = "This is a simple dom related js project that I have made on my own for practice!">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="nine.avif">
+    </head>
+    <body>
+        <header>
+            <h2>🤔GUESS THE NUMBER GAME🤔</h2>
+        </header>
+
+        <main>
+            <article>
+                <ul>
+                    <li>
+                        <p>Guess a random number between <span style = "background-color: yellowgreen;color:black;">10 to 50</span>😃 </p>
+                    </li>
+                    <li>
+                        <p>You will be given <span style = "background-color: yellowgreen;color:black;">5 chances</span> to make the right guess! 😵</p>
+                    </li>
+                    <li>
+                        <p>Game stops after 5 chances. Click on start to new game.💪🏼</p>
+                    </li>
+                </ul>
+            </article>
+            <!--Adding a new form for taking input-->
+            <form>
+
+                <p>
+                    <input type="text" id = "userGuess">
+                </p>
+
+                <p>
+                    <input type="submit" id = "submit" value = "GUESS">
+                </p>
+            </form>
+
+            <!--Adding some sort of a leaderboard for the user-->
+            <article id = "guess_display_section">
+                
+                <p> ☕ Total Guesses:  <span id = "allGuesses"></span></p>
+                <p> ⏳ Guesses Remaining:  <span id  = "remainingGuesses">5</span></p>
+                <p id = "resultPara"></p>
+
+            </article>
+        </main>
+        
+    </body>
+    <script src ="script.js"></script>
+</html>
+
